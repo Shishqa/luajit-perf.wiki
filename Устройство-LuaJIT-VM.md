@@ -1,5 +1,6 @@
 ## Ссылки
 Поверхностно, но понятно: [тык](https://www.youtube.com/watch?v=Q3r9IWYDGsc&ab_channel=InnopolisCity)
+
 Глубокий разбор: [тык](https://www.youtube.com/watch?v=EaLboOUG9VQ&feature=youtu.be&ab_channel=softdevteamuk)
 
 # Архитектура LuaJIT
@@ -18,6 +19,7 @@
 - У такого подхода есть существенный минус — мы не сможем поддерживать 64-битные указатели. В форке LuaVela эту проблему решили, расширив TValue до 128 бит. В современной версии LuaJIT 2.1 используется [LG_GC64](https://youtu.be/ZeaDk9ElKws)
 
 [Как работает stack unwinding](https://github.com/raptorjit/raptorjit/issues/110)
+
 [Интерпретатор байт-кода](https://github.com/tarantool/luajit/blob/tarantool/src/vm_x86.dasc)
 
 ## JIT
